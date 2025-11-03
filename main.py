@@ -1,5 +1,6 @@
 def say_hello(name: str):
     print(f"Hello, {name}!")
+    print("Nice to meet you!")  # 新增一行
 
 def say_goodbye(name: str):
     print(f"Goodbye, {name}!")
